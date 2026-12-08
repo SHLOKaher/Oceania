@@ -1,0 +1,290 @@
+{
+  "provenance_status": "AUTHENTIC_FIXTURE",
+  "authoritative": true,
+  "is_synthetic": false,
+  "synced_at": "2026-08-22T04:12:26.224993+00:00",
+  "source": "E.U. Copernicus Marine Service STAC Catalogue",
+  "total_products": 14,
+  "total_datasets": 80,
+  "total_services": 509,
+  "products": [
+    {
+      "product_id": "GLOBAL_ANALYSISFORECAST_PHY_001_024",
+      "title": "Global Ocean Physics Analysis and Forecast",
+      "description": "The Operational Mercator global ocean analysis and forecast system at 1/12 degree is providing 10 days of 3D global ocean forecasts updated daily. The time series is aggregated in time in order to reach a two full year\u2019s time series sliding window.\n\nThis product includes daily and monthly mean files of temperature, salinity, currents, sea level, mixed layer depth and ice parameters from the top to the bottom over the global ocean. It also includes hourly mean surface fields for sea level height, temperature and currents. The global ocean output files are displayed with a 1/12 degree horizontal resolution with regular longitude/latitude equirectangular projection.\n\n50 vertical levels are ranging from 0 to 5500 meters.\n\nThis product also delivers a special dataset for surface current which also includes wave and tidal drift called SMOC (Surface merged Ocean Current).",
+      "domain": "GLOBAL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00016",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_ANALYSISFORECAST_PHY_001_024.jpg",
+      "datasets": [
+        "cmems_mod_glo_phy-cur_anfc_0.083deg_P1D-m",
+        "cmems_mod_glo_phy-cur_anfc_0.083deg_P1M-m",
+        "cmems_mod_glo_phy-cur_anfc_0.083deg_PT6H-i",
+        "cmems_mod_glo_phy-so_anfc_0.083deg_P1D-m",
+        "cmems_mod_glo_phy-so_anfc_0.083deg_P1M-m",
+        "cmems_mod_glo_phy-so_anfc_0.083deg_PT6H-i",
+        "cmems_mod_glo_phy-thetao_anfc_0.083deg_P1D-m",
+        "cmems_mod_glo_phy-thetao_anfc_0.083deg_P1M-m",
+        "cmems_mod_glo_phy-thetao_anfc_0.083deg_PT6H-i",
+        "cmems_mod_glo_phy-wcur_anfc_0.083deg_P1D-m",
+        "cmems_mod_glo_phy-wcur_anfc_0.083deg_P1M-m",
+        "cmems_mod_glo_phy_anfc_0.083deg-climatology-uncertainty_P1M-m",
+        "cmems_mod_glo_phy_anfc_0.083deg-sst-anomaly_P1D-m",
+        "cmems_mod_glo_phy_anfc_0.083deg-sst-anomaly_P1M-m",
+        "cmems_mod_glo_phy_anfc_0.083deg_P1D-m",
+        "cmems_mod_glo_phy_anfc_0.083deg_P1M-m",
+        "cmems_mod_glo_phy_anfc_0.083deg_PT1H-m",
+        "cmems_mod_glo_phy_anfc_0.083deg_static",
+        "cmems_mod_glo_phy_anfc_merged-sl_PT1H-i",
+        "cmems_mod_glo_phy_anfc_merged-uv_PT1H-i"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "GLOBAL_MULTIYEAR_PHY_001_030",
+      "title": "Global Ocean Physics Reanalysis",
+      "description": "The GLORYS12V1 product is the CMEMS global ocean eddy-resolving (1/12\u00b0 horizontal resolution, 50 vertical levels) reanalysis covering the altimetry (1993 onward).\n\nIt is based largely on the current real-time global forecasting CMEMS system. The model component is the NEMO platform driven at surface by ECMWF ERA-Interim then ERA5 reanalyses for recent years. Observations are assimilated by means of a reduced-order Kalman filter. Along track altimeter data (Sea Level Anomaly), Satellite Sea Surface Temperature, Sea Ice Concentration and In situ Temperature and Salinity vertical Profiles are jointly assimilated. Moreover, a 3D-VAR scheme provides a correction for the slowly-evolving large-scale biases in temperature and salinity.\n\nThis product includes daily and monthly mean files for  temperature, salinity, currents, sea level, mixed layer depth and ice parameters from the top to the bottom. The global ocean output files are displayed on a standard regular grid at 1/12\u00b0 (approximatively 8 km) and on 50 standard levels.\n\n**References:**\n\n* Lellouche Jean-Michel, Greiner Eric, Bourdall\u00e9-Badie Romain, Garric Gilles, Melet Ang\u00e9lique, Dr\u00e9villon Marie, Bricaud Cl\u00e9ment, Hamon Mathieu, Le Galloudec Olivier, Regnier Charly, Candela Tony, Testut Charles-Emmanuel, Gasparin Florent, Ruggiero Giovanni, Benkiran Mounir, Drillet Yann, Le Traon Pierre-Yves https://doi.org/10.3389/feart.2021.698876\n",
+      "domain": "GLOBAL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00021",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_MULTIYEAR_PHY_001_030.jpg",
+      "datasets": [
+        "cmems_mod_glo_phy_my_0.083deg-climatology_P1M-m",
+        "cmems_mod_glo_phy_my_0.083deg_P1D-m",
+        "cmems_mod_glo_phy_my_0.083deg_P1M-m",
+        "cmems_mod_glo_phy_my_0.083deg_static"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "GLOBAL_ANALYSISFORECAST_BGC_001_028",
+      "title": "Global Ocean Biogeochemistry Analysis and Forecast",
+      "description": "The Operational Mercator Ocean biogeochemical global ocean analysis and forecast system  at 1/4 degree is providing 10 days of 3D global ocean forecasts updated daily. The time series is aggregated in time, in order to reach a two full year\u2019s time series sliding window. This product includes daily and monthly mean files of biogeochemical parameters (chlorophyll, nitrate, phosphate, silicate, dissolved oxygen, dissolved iron, primary production, phytoplankton, zooplankton, PH, and surface partial pressure of carbon dioxyde) over the global ocean. The global ocean output files are displayed with a 1/4 degree horizontal resolution with regular longitude/latitude equirectangular projection. 50 vertical levels are ranging from 0 to 5700 meters.\n\n* NEMO version (v3.6_STABLE)\n* Forcings: GLOBAL_ANALYSISFORECAST_PHYS_001_024 at daily frequency.                                                                           \n* Outputs mean fields are interpolated on a standard regular grid in NetCDF format.\n* Initial conditions: World Ocean Atlas 2013 for nitrate, phosphate, silicate and dissolved oxygen, GLODAPv2 for DIC and Alkalinity, and climatological model outputs for Iron and DOC \n* Quality/Accuracy/Calibration information: See the related [QuID](https://documentation.marine.copernicus.eu/QUID/CMEMS-GLO-QUID-001-028.pdf)",
+      "domain": "GLOBAL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00015",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_ANALYSISFORECAST_BGC_001_028.jpg",
+      "datasets": [
+        "cmems_mod_glo_bgc-bio_anfc_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc-bio_anfc_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc-car_anfc_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc-car_anfc_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc-co2_anfc_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc-co2_anfc_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc-nut_anfc_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc-nut_anfc_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc-optics_anfc_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc-optics_anfc_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc-pft_anfc_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc-pft_anfc_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc-plankton_anfc_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc-plankton_anfc_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc_anfc_0.25deg_static"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "GLOBAL_MULTIYEAR_BGC_001_029",
+      "title": "Global Ocean Biogeochemistry Hindcast",
+      "description": "The biogeochemical hindcast for global ocean is produced at Mercator-Ocean (Toulouse. France). It provides 3D biogeochemical fields since year 1993 at 1/4 degree and on 75 vertical levels. It uses PISCES biogeochemical model (available on the NEMO modelling platform). No data assimilation in this product.\n\n* Latest NEMO version (v3.6_STABLE)\n* Forcings: FREEGLORYS2V4 ocean physics produced at Mercator-Ocean and ERA-Interim atmosphere produced at ECMWF at a daily frequency                                                                           \n* Outputs: Daily (chlorophyll. nitrate. phosphate. silicate. dissolved oxygen. primary production) and monthly (chlorophyll. nitrate. phosphate. silicate. dissolved oxygen. primary production. iron. phytoplankton in carbon) 3D mean fields interpolated on a standard regular grid in NetCDF format. The simulation is performed once and for all.\n* Initial conditions: World Ocean Atlas 2013 for nitrate. phosphate. silicate and dissolved oxygen. GLODAPv2 for DIC and Alkalinity. and climatological model outputs for Iron and DOC \n* Quality/Accuracy/Calibration information: See the related QuID",
+      "domain": "GLOBAL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00019",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_MULTIYEAR_BGC_001_029.jpg",
+      "datasets": [
+        "cmems_mod_glo_bgc_my_0.25deg_P1D-m",
+        "cmems_mod_glo_bgc_my_0.25deg_P1M-m",
+        "cmems_mod_glo_bgc_my_0.25deg_static"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "GLOBAL_ANALYSISFORECAST_WAV_001_027",
+      "title": "Global Ocean Waves Analysis and Forecast",
+      "description": "The operational global ocean analysis and forecast system of M\u00e9t\u00e9o-France with a resolution of 1/12 degree is providing daily analyses and 10 days forecasts for the global ocean sea surface waves. This product includes 3-hourly instantaneous fields of integrated wave parameters from the total spectrum (significant height, period, direction, Stokes drift,...etc), as well as the following partitions: the wind wave, the primary and secondary swell waves.\n \nThe global wave system of M\u00e9t\u00e9o-France is based on the wave model MFWAM which is a third generation wave model. MFWAM uses the computing code ECWAM-IFS-38R2 with a dissipation terms developed by Ardhuin et al. (2010). The model MFWAM was upgraded on november 2014 thanks to improvements obtained from the european research project \u00ab my wave \u00bb (Janssen et al. 2014). The model mean bathymetry is generated by using 2-minute gridded global topography data ETOPO2/NOAA. Native model grid is irregular with decreasing distance in the latitudinal direction close to the poles. At the equator the distance in the latitudinal direction is more or less fixed with grid size 1/10\u00b0. The operational model MFWAM is driven by 6-hourly analysis and 3-hourly forecasted winds from the IFS-ECMWF atmospheric system. The wave spectrum is discretized in 24 directions and 30 frequencies starting from 0.035 Hz to 0.58 Hz. The model MFWAM uses the assimilation of altimeters with a time step of 6 hours. The global wave system provides analysis 4 times a day, and a forecast of 10 days at 0:00 UTC. The wave model MFWAM uses the partitioning to split the swell spectrum in primary and secondary swells.\n\n**References:**\n\n* F. Ardhuin, R. Magne, J-F. Filipot, A. Van der Westhyusen, A. Roland, P. Quefeulou, J. M. Lef\u00e8vre, L. Aouf, A. Babanin and F. Collard : Semi empirical dissipation source functions for wind-wave models : Part I, definition and calibration and validation at global scales. Journal of Physical Oceanography, March 2010.\n* P. Janssen, L. Aouf, A. Behrens, G. Korres, L. Cavalieri, K. Christiensen, O. Breivik : Final report of work-package I in my wave project. December 2014.\n",
+      "domain": "GLOBAL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00017",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_ANALYSISFORECAST_WAV_001_027.jpg",
+      "datasets": [
+        "cmems_mod_glo_wav_anfc_0.083deg_PT3H-i",
+        "cmems_mod_wav_anfc_0.083deg_static"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "GLOBAL_MULTIYEAR_WAV_001_032",
+      "title": "Global Ocean Waves Reanalysis",
+      "description": "GLOBAL_MULTIYEAR_WAV_001_032 for the global wave reanalysis describing past sea states since years 1980. This product also bears the name of WAVERYS within the GLO-HR MFC for correspondence to other global multi-year products like GLORYS. BIORYS. etc. The core of WAVERYS is based on the MFWAM model. a third generation wave model that calculates the wave spectrum. i.e. the distribution of sea state energy in frequency and direction on a 1/5\u00b0 irregular grid. Average wave quantities derived from this wave spectrum such as the SWH (significant wave height) or the average wave period are delivered on a regular 1/5\u00b0 grid with a 3h time step. The wave spectrum is discretized into 30 frequencies obtained from a geometric sequence of first member 0.035 Hz and a reason 7.5. WAVERYS takes into account oceanic currents from the GLORYS12 physical ocean reanalysis and assimilates SWH observed from historical altimetry missions and directional wave spectra from Sentinel 1 SAR from 2017 onwards.",
+      "domain": "GLOBAL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00022",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_MULTIYEAR_WAV_001_032.jpg",
+      "datasets": [
+        "cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m",
+        "cmems_mod_glo_wav_my_0.2deg_PT3H-i",
+        "cmems_mod_glo_wav_my_0.2deg_static"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "SEAICE_GLO_SEAICE_L4_NRT_OBSERVATIONS_011_001",
+      "title": "Global Ocean - Arctic and Antarctic - Sea Ice Concentration, Edge, Type and Drift (OSI-SAF)",
+      "description": "For the Global - Arctic and Antarctic - Ocean. The OSI SAF delivers five global sea ice products in operational mode: sea ice concentration, sea ice edge, sea ice type (OSI-401, OSI-402, OSI-403, OSI-405 and OSI-408). The sea ice concentration, edge and type products are delivered daily at 10km resolution and the sea ice drift in 62.5km resolution, all in polar stereographic projections covering the Northern Hemisphere and the Southern Hemisphere. The sea ice drift motion vectors have a time-span of 2 days. These are the Sea Ice operational nominal products for the Global Ocean.",
+      "domain": "SEAICE",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00134",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SEAICE_GLO_SEAICE_L4_NRT_OBSERVATIONS_011_001.jpg",
+      "datasets": [
+        "osisaf_obs-si_glo_phy-sic-north_nrt_amsr2_l4_P1D-m",
+        "osisaf_obs-si_glo_phy-sic-north_nrt_ssmis_l4_P1D-m",
+        "osisaf_obs-si_glo_phy-sic-south_nrt_amsr2_l4_P1D-m",
+        "osisaf_obs-si_glo_phy-sic-south_nrt_ssmis_l4_P1D-m",
+        "osisaf_obs-si_glo_phy-sidrift_nrt_nh_P1D-m",
+        "osisaf_obs-si_glo_phy-sidrift_nrt_sh_P1D-m",
+        "osisaf_obs-si_glo_phy-siedge_nrt_nh-P1D",
+        "osisaf_obs-si_glo_phy-siedge_nrt_sh-P1D",
+        "osisaf_obs-si_glo_phy-sitype_nrt_nh-P1D",
+        "osisaf_obs-si_glo_phy-sitype_nrt_sh-P1D"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001",
+      "title": "Global Ocean OSTIA Sea Surface Temperature and Sea Ice Analysis",
+      "description": "For the Global Ocean- the OSTIA global foundation Sea Surface Temperature product provides daily gap-free maps of: Foundation Sea Surface Temperature at 0.05\u00b0 x 0.05\u00b0 horizontal grid resolution, using in-situ and satellite data from both infrared and microwave radiometers. \n\nThe Operational Sea Surface Temperature and Ice Analysis (OSTIA) system is run by the UK's Met Office. OSTIA uses satellite data provided by the GHRSST project together with in-situ observations to determine the sea surface temperature.\nA high resolution (1/20\u00b0 - approx. 6 km) daily analysis of sea surface temperature (SST) is produced for the global ocean and some lakes.\n\n**References:**\n\n* Good, S.; Fiedler, E.; Mao, C.; Martin, M.J.; Maycock, A.; Reid, R.; Roberts-Jones, J.; Searle, T.; Waters, J.; While, J.; Worsfold, M. The Current Configuration of the OSTIA System for Operational Production of Foundation Sea Surface Temperature and Ice Concentration Analyses. Remote Sens. 2020, 12, 720. doi: 10.3390/rs12040720\n* Donlon, C.J., Martin, M., Stark, J., Roberts-Jones, J., Fiedler, E., and Wimmer, W., 2012, The Operational Sea Surface Temperature and Sea Ice Analysis (OSTIA) system. Remote Sensing of the Environment. doi: 10.1016/j.rse.2010.10.017 2011.\n* John D. Stark, Craig J. Donlon, Matthew J. Martin and Michael E. McCulloch, 2007, OSTIA : An operational, high resolution, real time, global sea surface temperature analysis system., Oceans 07 IEEE Aberdeen, conference proceedings. Marine challenges: coastline to deep sea. Aberdeen, Scotland.IEEE.\n",
+      "domain": "SST",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00165",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001.jpg",
+      "datasets": [
+        "METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "SEALEVEL_GLO_PHY_L4_NRT_008_046",
+      "title": "GLOBAL OCEAN GRIDDED L4 SEA SURFACE HEIGHTS AND DERIVED VARIABLES NRT",
+      "description": "Altimeter satellite gridded Sea Level Anomalies (SLA) computed with respect to a twenty-year [1993, 2012] mean. The SLA is estimated by Optimal Interpolation, merging the L3 along-track measurement from the different altimeter missions available. Part of the processing is fitted to the Global Ocean. (see QUID document or http://duacs.cls.fr [](http://duacs.cls.fr) pages for processing details). The product gives additional variables (i.e. Absolute Dynamic Topography and geostrophic currents (absolute and anomalies)). It serves in near-real time applications.\nThis product is processed by the DUACS multimission altimeter data processing system.",
+      "domain": "SEALEVEL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00149",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SEALEVEL_GLO_PHY_L4_NRT_008_046.jpg",
+      "datasets": [
+        "cmems_obs-sl_glo_phy-ssh_nrt_allsat-l4-duacs-0.125deg_P1D",
+        "cmems_obs-sl_glo_phy-ssh_nrt_allsat-l4-duacs-0.25deg_P1D",
+        "cmems_obs-sl_glo_phy-ssh_nrt_demo-allsat-swos-l4-duacs-0.125deg_P1D-i"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "SEALEVEL_GLO_PHY_L4_MY_008_047",
+      "title": "GLOBAL OCEAN GRIDDED L4 SEA SURFACE HEIGHTS AND DERIVED VARIABLES REPROCESSED (1993-ONGOING)",
+      "description": "Altimeter satellite gridded Sea Level Anomalies (SLA) computed with respect to a twenty-year [1993, 2012] mean. The SLA is estimated by Optimal Interpolation, merging the L3 along-track measurement from the different altimeter missions available. Part of the processing is fitted to the Global ocean. (see QUID document or http://duacs.cls.fr [](http://duacs.cls.fr) pages for processing details). The product gives additional variables (i.e. Absolute Dynamic Topography and geostrophic currents (absolute and anomalies)). It serves in delayed-time applications.\nThis product is processed by the DUACS multimission altimeter data processing system.",
+      "domain": "SEALEVEL",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00148",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/SEALEVEL_GLO_PHY_L4_MY_008_047.jpg",
+      "datasets": [
+        "cmems_obs-sl_glo_phy-ssh_my_allsat-demo-l4-duacs-0.125deg_P1D-i",
+        "cmems_obs-sl_glo_phy-ssh_my_allsat-l4-duacs-0.125deg_P1D",
+        "cmems_obs-sl_glo_phy-ssh_my_allsat-l4-duacs-0.125deg_P1M-m"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "OCEANCOLOUR_GLO_BGC_L4_NRT_009_102",
+      "title": "Global Ocean Colour (Copernicus-GlobColour), Bio-Geo-Chemical, L4 (monthly and interpolated) from Satellite Observations (Near Real Time)",
+      "description": "For the **Global** Ocean **Satellite Observations**, ACRI-ST company (Sophia Antipolis, France) is providing **Bio-Geo-Chemical (BGC)** products based on the **Copernicus-GlobColour** processor.\n* Upstreams: SeaWiFS, MODIS, MERIS, VIIRS-SNPP & JPSS1, OLCI-S3A & S3B for the **multi** products, and S3A & S3B only for the **olci** products.\n* Variables: Chlorophyll-a (**CHL**), Phytoplankton Functional types and sizes (**PFT**), Primary Production (**PP**), Suspended Matter (**SPM**), Secchi Transparency Depth (**ZSD**), Diffuse Attenuation (**KD490**), Particulate Backscattering (**BBP**), Absorption Coef. (**CDM**) and Reflectance (**RRS**).\n\n* Temporal resolutions: **monthly** plus, for some variables, **daily gap-free** based on a space-time interpolation to provide a **cloud free** product.\n* Spatial resolutions: **4 km** and a finer resolution based on olci **300 meters** inputs.\n* Recent products are organized in datasets called Near Real Time (**NRT**) and long time-series (from 1997) in datasets called Multi-Years (**MY**).\n\nTo find the **Copernicus-GlobColour** products in the catalogue, use the search keyword **GlobColour**.\n\n**References:**\n\n* Gohin, F., Druon, J.N. and Lampert, L.: A five channel chlorophyll concentration algorithm applied to SeaWiFS data processed by SeaDAS in coastal waters. International journal of remote sensing, 23(8), 1639-1661, https://doi.org/10.1080/01431160110071879, 2002.\n* Hu, C., Lee, Z. and Franz, B.: Chlorophyll-a algorithms for oligotrophic oceans: A novel approach based on three\u2010band reflectance difference. Journal of Geophysical Research: Oceans, 117(C1). https://doi.org/10.1029/2011jc007395, 2012\n* Xi H., Losa N. S., Mangin A, Garnesson P., Bretagnon M., Demaria J, Soppa A. M., Hembise Fanton d'Andon O., Bracher A.(2021) Global chlorophyll a concentrations of phytoplankton functional types with detailed uncertainty assessment using multi\u2010sensor ocean color and sea surface temperature satellite products, Journal of Geophysical Research Oceans 126(5), https://doi.org/10.1029/2020JC017127\n* Sieburth, J. M., Smetacek, V., & Lenz, J. (1978). Pelagic ecosystem structure: Heterotrophic compartments of the plankton and their relationship to plankton size fractions 1. Limnology and oceanography, 23(6), 1256-1263.\n* Antoine, D., and Morel, A. Oceanic primary production: 1. Adaptation of a spectral light\u2010photosynthesis model in view of application to satellite chlorophyll observations. Global biogeochemical cycles, 10(1), 43-55, https://doi/10.1029/95GB02831, 1996.\n* Gohin, F.: Annual cycles of chlorophyll-a, non-algal suspended particulate matter, and turbidity observed from space and in situ in coastal waters, Ocean Sci., 7, 705-732, https://doi.org/10.5194/os-7-705-2011, 2011.\n* Doron, M., Babin, M., Mangin, A. and O. Fanton d'Andon. Estimation of light penetration, and horizontal and vertical visibility in oceanic and coastal waters from surface reflectance. Journal of Geophysical Research, volume 112, C06003, https://doi.org/10.1029/2006JC004007, 2006\n* Loisel, H., Stramski, D., Dessailly, D., J amet, C., Li, L., & Reynolds, R. A. (2018). An inverse model for estimating the optical absorption and backscattering coefficients of seawater from remote-sensing reflectance over a broad range of oceanic and coastal marine environments. Journal of Geophysical Research: Oceans, 123, 2141\u20132171, https://doi.org/10.1002/ 2017JC01363\n* Bonelli, A. G., et al. (2021). Colored dissolved organic matter absorption at global scale from ocean color radiometry observation: Spatio-temporal variability and contribution to the absorption budget. Remote Sensing of Environment, 265, 112637. https://doi.org/10.1016/j.rse.2021.112637\n",
+      "domain": "OCEANCOLOUR",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00279",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/OCEANCOLOUR_GLO_BGC_L4_NRT_009_102.jpg",
+      "datasets": [
+        "cmems_obs-oc_glo_bgc-optics_nrt_l4-multi-4km_P1M",
+        "cmems_obs-oc_glo_bgc-plankton_nrt_l4-gapfree-multi-4km_P1D",
+        "cmems_obs-oc_glo_bgc-plankton_nrt_l4-multi-4km_P1M",
+        "cmems_obs-oc_glo_bgc-plankton_nrt_l4-olci-300m_P1M",
+        "cmems_obs-oc_glo_bgc-plankton_nrt_l4-olci-4km_P1M",
+        "cmems_obs-oc_glo_bgc-pp_nrt_l4-multi-4km_P1M",
+        "cmems_obs-oc_glo_bgc-reflectance_nrt_l4-multi-4km_P1M",
+        "cmems_obs-oc_glo_bgc-reflectance_nrt_l4-olci-300m_P1M",
+        "cmems_obs-oc_glo_bgc-reflectance_nrt_l4-olci-4km_P1M",
+        "cmems_obs-oc_glo_bgc-transp_nrt_l4-gapfree-multi-4km_P1D",
+        "cmems_obs-oc_glo_bgc-transp_nrt_l4-multi-4km_P1M",
+        "cmems_obs-oc_glo_bgc-transp_nrt_l4-olci-4km_P1M"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "WIND_GLO_PHY_L4_NRT_012_004",
+      "title": "Global Ocean Hourly Sea Surface Wind and Stress from Scatterometer and Model",
+      "description": "For the Global Ocean - The product contains hourly Level-4 sea surface wind and stress fields at 0.125 degrees horizontal spatial resolution. Scatterometer observations for Metop-B and Metop-C ASCAT and their collocated European Centre for Medium-Range Weather Forecasts (ECMWF) operational model variables are used to calculate temporally-averaged difference fields. These fields are used to correct for persistent biases in hourly ECMWF operational model fields. The product provides stress-equivalent wind and stress variables as well as their divergence and curl. The applied bias corrections, the standard deviation of the differences (for wind and stress fields) and difference of variances (for divergence and curl fields) are included in the product.",
+      "domain": "WIND",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00305",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/WIND_GLO_PHY_L4_NRT_012_004.jpg",
+      "datasets": [
+        "cmems_obs-wind_glo_phy_nrt_l4_0.125deg_PT1H"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "WIND_GLO_PHY_L4_MY_012_006",
+      "title": "Global Ocean Hourly Reprocessed Sea Surface Wind and Stress from Scatterometer and Model",
+      "description": "For the Global Ocean - The product contains hourly Level-4 sea surface wind and stress fields at 0.125 and 0.25 degrees horizontal spatial resolution. Scatterometer observations and their collocated European Centre for Medium-Range Weather Forecasts (ECMWF) ERA5 reanalysis model variables are used to calculate temporally-averaged difference fields. These fields are used to correct for persistent biases in hourly ECMWF ERA5 model fields. Bias corrections are based on scatterometer observations from Metop-A, Metop-B, Metop-C ASCAT (0.125 degrees) and QuikSCAT SeaWinds, ERS-1 and ERS-2 SCAT (0.25 degrees). The product provides stress-equivalent wind and stress variables as well as their divergence and curl. The applied bias corrections, the standard deviation of the differences (for wind and stress fields) and difference of variances (for divergence and curl fields) are included in the product.",
+      "domain": "WIND",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00185",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/WIND_GLO_PHY_L4_MY_012_006.jpg",
+      "datasets": [
+        "cmems_obs-wind_glo_phy_my_l4_0.125deg_PT1H",
+        "cmems_obs-wind_glo_phy_my_l4_0.25deg_PT1H"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    },
+    {
+      "product_id": "INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030",
+      "title": "Global Ocean- In-Situ Near-Real-Time Observations",
+      "description": "Global Ocean   - near real-time (NRT) in situ quality controlled observations, hourly updated and distributed by INSTAC  within 24-48 hours from acquisition in average. Data are collected mainly through global networks (Argo, OceanSites, GOSUD, EGO) and through the GTS",
+      "domain": "INSITU",
+      "source": "Copernicus Marine Service (E.U. Copernicus Programme)",
+      "license": "CC-BY-4.0 / Copernicus Marine Data Policy",
+      "doi": "10.48670/moi-00036",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030.jpg",
+      "datasets": [
+        "cmems_obs-ins_glo_phybgcwav_mynrt_na_irr"
+      ],
+      "provenance": "AUTHENTIC_FIXTURE",
+      "authoritative": true
+    }
+  ],
+  "provenance_tier": "VERIFIED_OFFLINE_FIXTURE",
+  "is_authentic": true
+}

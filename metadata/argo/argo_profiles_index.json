@@ -1,0 +1,1915 @@
+{
+  "total_profiles": 120,
+  "profiles": [
+    {
+      "profile_id": "6903240_184",
+      "platform_id": "6903240",
+      "cycle_number": 184,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 46.1731,
+      "longitude": -37.8998,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906452_211",
+      "platform_id": "5906452",
+      "cycle_number": 211,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 30.1391,
+      "longitude": -166.4451,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903281_160",
+      "platform_id": "4903281",
+      "cycle_number": 160,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 26.9422,
+      "longitude": 130.3901,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2902797_248",
+      "platform_id": "2902797",
+      "cycle_number": 248,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -55.4524,
+      "longitude": 124.091,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1902355_200",
+      "platform_id": "1902355",
+      "cycle_number": 200,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -2.3214,
+      "longitude": -29.1674,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3901733_150",
+      "platform_id": "3901733",
+      "cycle_number": 150,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 35.3529,
+      "longitude": 10.1917,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7900669_224",
+      "platform_id": "7900669",
+      "cycle_number": 224,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 63.7386,
+      "longitude": 2.8953,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6901973_182",
+      "platform_id": "6901973",
+      "cycle_number": 182,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -17.3542,
+      "longitude": -7.7829,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5904975_232",
+      "platform_id": "5904975",
+      "cycle_number": 232,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 56.707,
+      "longitude": -57.627,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903458_187",
+      "platform_id": "2903458",
+      "cycle_number": 187,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 17.9272,
+      "longitude": 70.7167,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905232_200",
+      "platform_id": "5905232",
+      "cycle_number": 200,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -31.5527,
+      "longitude": -102.3916,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4901942_149",
+      "platform_id": "4901942",
+      "cycle_number": 149,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 36.3839,
+      "longitude": 126.6042,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6903396_196",
+      "platform_id": "6903396",
+      "cycle_number": 196,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 43.5626,
+      "longitude": -32.8291,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906608_223",
+      "platform_id": "5906608",
+      "cycle_number": 223,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 38.0451,
+      "longitude": -157.1846,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903437_172",
+      "platform_id": "4903437",
+      "cycle_number": 172,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 27.5307,
+      "longitude": 137.8734,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2902953_260",
+      "platform_id": "2902953",
+      "cycle_number": 260,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -51.7575,
+      "longitude": 118.0336,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1902511_212",
+      "platform_id": "1902511",
+      "cycle_number": 212,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 2.3477,
+      "longitude": -33.9435,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3901889_162",
+      "platform_id": "3901889",
+      "cycle_number": 162,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 35.7925,
+      "longitude": 11.7678,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7900825_236",
+      "platform_id": "7900825",
+      "cycle_number": 236,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 67.5322,
+      "longitude": -5.6066,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6902129_194",
+      "platform_id": "6902129",
+      "cycle_number": 194,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -18.2027,
+      "longitude": -7.2214,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905131_244",
+      "platform_id": "5905131",
+      "cycle_number": 244,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 60.7151,
+      "longitude": -49.5498,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903614_199",
+      "platform_id": "2903614",
+      "cycle_number": 199,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 19.9698,
+      "longitude": 71.4447,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905388_212",
+      "platform_id": "5905388",
+      "cycle_number": 212,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -23.0292,
+      "longitude": -118.1932,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4902098_161",
+      "platform_id": "4902098",
+      "cycle_number": 161,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 37.3624,
+      "longitude": 129.0783,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6903552_208",
+      "platform_id": "6903552",
+      "cycle_number": 208,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 47.1371,
+      "longitude": -32.3936,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906764_210",
+      "platform_id": "5906764",
+      "cycle_number": 210,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 28.1363,
+      "longitude": -166.6041,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903593_159",
+      "platform_id": "4903593",
+      "cycle_number": 159,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 23.779,
+      "longitude": 134.7029,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903109_247",
+      "platform_id": "2903109",
+      "cycle_number": 247,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -52.5481,
+      "longitude": 121.1163,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1902667_199",
+      "platform_id": "1902667",
+      "cycle_number": 199,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 2.021,
+      "longitude": -28.6081,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3902045_149",
+      "platform_id": "3902045",
+      "cycle_number": 149,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 35.6287,
+      "longitude": 3.9343,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7900981_223",
+      "platform_id": "7900981",
+      "cycle_number": 223,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 67.4283,
+      "longitude": 9.1503,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6902285_181",
+      "platform_id": "6902285",
+      "cycle_number": 181,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -21.561,
+      "longitude": -20.8892,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905287_231",
+      "platform_id": "5905287",
+      "cycle_number": 231,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 55.93,
+      "longitude": -60.6195,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903770_186",
+      "platform_id": "2903770",
+      "cycle_number": 186,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 9.7829,
+      "longitude": 55.7877,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905544_199",
+      "platform_id": "5905544",
+      "cycle_number": 199,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -33.0028,
+      "longitude": -119.9864,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4902254_148",
+      "platform_id": "4902254",
+      "cycle_number": 148,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 44.9295,
+      "longitude": 135.5117,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6903708_195",
+      "platform_id": "6903708",
+      "cycle_number": 195,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 46.9877,
+      "longitude": -29.6903,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906920_222",
+      "platform_id": "5906920",
+      "cycle_number": 222,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 36.6638,
+      "longitude": -154.2763,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903749_171",
+      "platform_id": "4903749",
+      "cycle_number": 171,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 25.5168,
+      "longitude": 128.6131,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903265_259",
+      "platform_id": "2903265",
+      "cycle_number": 259,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -54.3095,
+      "longitude": 123.2544,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1902823_211",
+      "platform_id": "1902823",
+      "cycle_number": 211,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 0.1328,
+      "longitude": -25.2906,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3902201_161",
+      "platform_id": "3902201",
+      "cycle_number": 161,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 32.8165,
+      "longitude": 17.3213,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7901137_235",
+      "platform_id": "7901137",
+      "cycle_number": 235,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 71.2811,
+      "longitude": 13.1518,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6902441_193",
+      "platform_id": "6902441",
+      "cycle_number": 193,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -26.2677,
+      "longitude": -12.0914,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905443_243",
+      "platform_id": "5905443",
+      "cycle_number": 243,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 52.7858,
+      "longitude": -59.6987,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903926_198",
+      "platform_id": "2903926",
+      "cycle_number": 198,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 15.6305,
+      "longitude": 61.1722,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905700_211",
+      "platform_id": "5905700",
+      "cycle_number": 211,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -23.3071,
+      "longitude": -116.8702,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4902410_160",
+      "platform_id": "4902410",
+      "cycle_number": 160,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 38.359,
+      "longitude": 126.5517,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6903864_207",
+      "platform_id": "6903864",
+      "cycle_number": 207,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 47.5773,
+      "longitude": -25.8918,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5907076_234",
+      "platform_id": "5907076",
+      "cycle_number": 234,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 36.1167,
+      "longitude": -148.6951,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903905_158",
+      "platform_id": "4903905",
+      "cycle_number": 158,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 27.9641,
+      "longitude": 132.6355,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903421_246",
+      "platform_id": "2903421",
+      "cycle_number": 246,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -55.2803,
+      "longitude": 118.8956,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1902979_198",
+      "platform_id": "1902979",
+      "cycle_number": 198,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 0.1339,
+      "longitude": -14.7159,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3902357_148",
+      "platform_id": "3902357",
+      "cycle_number": 148,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 40.5125,
+      "longitude": 11.4967,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7901293_222",
+      "platform_id": "7901293",
+      "cycle_number": 222,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 65.9204,
+      "longitude": 1.6968,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6902597_180",
+      "platform_id": "6902597",
+      "cycle_number": 180,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -22.426,
+      "longitude": -13.9814,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905599_230",
+      "platform_id": "5905599",
+      "cycle_number": 230,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 52.7398,
+      "longitude": -59.6206,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904082_185",
+      "platform_id": "2904082",
+      "cycle_number": 185,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 11.6465,
+      "longitude": 66.8385,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905856_198",
+      "platform_id": "5905856",
+      "cycle_number": 198,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -26.761,
+      "longitude": -102.4319,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4902566_147",
+      "platform_id": "4902566",
+      "cycle_number": 147,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 35.0891,
+      "longitude": 142.13,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6904020_194",
+      "platform_id": "6904020",
+      "cycle_number": 194,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 47.1906,
+      "longitude": -18.8012,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5907232_221",
+      "platform_id": "5907232",
+      "cycle_number": 221,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 30.9996,
+      "longitude": -165.5045,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4904061_170",
+      "platform_id": "4904061",
+      "cycle_number": 170,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 23.6923,
+      "longitude": 139.9136,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903577_258",
+      "platform_id": "2903577",
+      "cycle_number": 258,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -49.3936,
+      "longitude": 105.8567,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1903135_210",
+      "platform_id": "1903135",
+      "cycle_number": 210,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -3.7637,
+      "longitude": -31.5002,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3902513_160",
+      "platform_id": "3902513",
+      "cycle_number": 160,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 34.294,
+      "longitude": 11.7212,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7901449_234",
+      "platform_id": "7901449",
+      "cycle_number": 234,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 68.1478,
+      "longitude": 2.2323,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6902753_192",
+      "platform_id": "6902753",
+      "cycle_number": 192,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -22.9168,
+      "longitude": -7.106,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905755_242",
+      "platform_id": "5905755",
+      "cycle_number": 242,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 51.6695,
+      "longitude": -49.0341,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904238_197",
+      "platform_id": "2904238",
+      "cycle_number": 197,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 16.7813,
+      "longitude": 62.886,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906012_210",
+      "platform_id": "5906012",
+      "cycle_number": 210,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -26.4192,
+      "longitude": -116.0151,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4902722_159",
+      "platform_id": "4902722",
+      "cycle_number": 159,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 35.1025,
+      "longitude": 135.4634,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6904176_206",
+      "platform_id": "6904176",
+      "cycle_number": 206,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 47.4533,
+      "longitude": -34.0973,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5907388_233",
+      "platform_id": "5907388",
+      "cycle_number": 233,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 26.645,
+      "longitude": -160.3947,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4904217_182",
+      "platform_id": "4904217",
+      "cycle_number": 182,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 31.014,
+      "longitude": 134.5539,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903733_245",
+      "platform_id": "2903733",
+      "cycle_number": 245,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -50.3726,
+      "longitude": 122.1007,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1903291_197",
+      "platform_id": "1903291",
+      "cycle_number": 197,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -3.7427,
+      "longitude": -30.1546,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3902669_147",
+      "platform_id": "3902669",
+      "cycle_number": 147,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 41.3226,
+      "longitude": 11.6102,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7901605_221",
+      "platform_id": "7901605",
+      "cycle_number": 221,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 63.3208,
+      "longitude": 11.485,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6902909_179",
+      "platform_id": "6902909",
+      "cycle_number": 179,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -21.4199,
+      "longitude": -15.1586,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5905911_229",
+      "platform_id": "5905911",
+      "cycle_number": 229,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 57.3518,
+      "longitude": -45.3636,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904394_184",
+      "platform_id": "2904394",
+      "cycle_number": 184,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 15.9746,
+      "longitude": 71.1845,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906168_197",
+      "platform_id": "5906168",
+      "cycle_number": 197,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -24.3525,
+      "longitude": -105.7245,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4902878_146",
+      "platform_id": "4902878",
+      "cycle_number": 146,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 35.347,
+      "longitude": 139.4269,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6904332_193",
+      "platform_id": "6904332",
+      "cycle_number": 193,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 48.2085,
+      "longitude": -35.0892,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5907544_220",
+      "platform_id": "5907544",
+      "cycle_number": 220,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 27.7608,
+      "longitude": -163.2999,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4904373_169",
+      "platform_id": "4904373",
+      "cycle_number": 169,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 33.6699,
+      "longitude": 142.9835,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2903889_257",
+      "platform_id": "2903889",
+      "cycle_number": 257,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -58.8697,
+      "longitude": 123.9029,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1903447_209",
+      "platform_id": "1903447",
+      "cycle_number": 209,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -5.3028,
+      "longitude": -23.7925,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3902825_159",
+      "platform_id": "3902825",
+      "cycle_number": 159,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 33.9229,
+      "longitude": 7.0848,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7901761_233",
+      "platform_id": "7901761",
+      "cycle_number": 233,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 66.3902,
+      "longitude": -4.9133,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6903065_191",
+      "platform_id": "6903065",
+      "cycle_number": 191,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -19.0379,
+      "longitude": -21.7982,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906067_241",
+      "platform_id": "5906067",
+      "cycle_number": 241,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 56.2755,
+      "longitude": -47.2922,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904550_196",
+      "platform_id": "2904550",
+      "cycle_number": 196,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 17.7197,
+      "longitude": 73.2927,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906324_209",
+      "platform_id": "5906324",
+      "cycle_number": 209,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -22.3222,
+      "longitude": -115.0089,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903034_158",
+      "platform_id": "4903034",
+      "cycle_number": 158,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 39.7535,
+      "longitude": 130.7607,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6904488_205",
+      "platform_id": "6904488",
+      "cycle_number": 205,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 41.4953,
+      "longitude": -36.131,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5907700_232",
+      "platform_id": "5907700",
+      "cycle_number": 232,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 36.796,
+      "longitude": -151.2728,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4904529_181",
+      "platform_id": "4904529",
+      "cycle_number": 181,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 34.1686,
+      "longitude": 139.0468,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904045_269",
+      "platform_id": "2904045",
+      "cycle_number": 269,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -58.698,
+      "longitude": 111.8565,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1903603_196",
+      "platform_id": "1903603",
+      "cycle_number": 196,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 0.5309,
+      "longitude": -30.7273,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3902981_146",
+      "platform_id": "3902981",
+      "cycle_number": 146,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 34.0503,
+      "longitude": 11.6747,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7901917_220",
+      "platform_id": "7901917",
+      "cycle_number": 220,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 67.6753,
+      "longitude": 3.885,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6903221_178",
+      "platform_id": "6903221",
+      "cycle_number": 178,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -21.5201,
+      "longitude": -19.0484,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906223_228",
+      "platform_id": "5906223",
+      "cycle_number": 228,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 59.5104,
+      "longitude": -43.9845,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904706_183",
+      "platform_id": "2904706",
+      "cycle_number": 183,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 9.0781,
+      "longitude": 74.3047,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906480_196",
+      "platform_id": "5906480",
+      "cycle_number": 196,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -30.9434,
+      "longitude": -100.7182,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903190_145",
+      "platform_id": "4903190",
+      "cycle_number": 145,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 36.9908,
+      "longitude": 129.5275,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6904644_192",
+      "platform_id": "6904644",
+      "cycle_number": 192,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 44.8881,
+      "longitude": -24.2252,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5907856_219",
+      "platform_id": "5907856",
+      "cycle_number": 219,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 26.4788,
+      "longitude": -149.3359,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4904685_168",
+      "platform_id": "4904685",
+      "cycle_number": 168,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 30.2197,
+      "longitude": 140.0663,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904201_256",
+      "platform_id": "2904201",
+      "cycle_number": 256,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -56.7484,
+      "longitude": 120.0828,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "1903759_208",
+      "platform_id": "1903759",
+      "cycle_number": 208,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -0.1915,
+      "longitude": -28.9711,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "3903137_158",
+      "platform_id": "3903137",
+      "cycle_number": 158,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 34.6248,
+      "longitude": 9.2716,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "7902073_232",
+      "platform_id": "7902073",
+      "cycle_number": 232,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 66.254,
+      "longitude": 7.118,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "6903377_190",
+      "platform_id": "6903377",
+      "cycle_number": 190,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -27.7265,
+      "longitude": -13.8173,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906379_240",
+      "platform_id": "5906379",
+      "cycle_number": 240,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 59.3774,
+      "longitude": -42.4666,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "2904862_195",
+      "platform_id": "2904862",
+      "cycle_number": 195,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 11.1137,
+      "longitude": 57.6529,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "5906636_208",
+      "platform_id": "5906636",
+      "cycle_number": 208,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": -30.6766,
+      "longitude": -106.0423,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD",
+        "DOXY",
+        "CHLA",
+        "BBP700"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    },
+    {
+      "profile_id": "4903346_157",
+      "platform_id": "4903346",
+      "cycle_number": 157,
+      "time": "2026-08-21T18:00:00Z",
+      "latitude": 39.8502,
+      "longitude": 136.0819,
+      "data_mode": "D",
+      "max_pressure_dbar": 2000.0,
+      "sensors": [
+        "CTD"
+      ],
+      "measurements_count": 22,
+      "qc_summary": "1 (All parameters Good)"
+    }
+  ]
+}
